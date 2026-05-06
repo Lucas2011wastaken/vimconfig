@@ -1,5 +1,5 @@
 " Maintainer:	Lucas2011 <shengjiongyuan@outlook.com>
-" Last change:	2025 Nov 14
+" Last change:	2026 Fri 2
 
 " When started as "evim", evim.vim will already have done these settings, bail
 " out.
@@ -185,3 +185,6 @@ augroup END
 if has('syntax') && has('eval')
     packadd! matchit
 endif
+
+let &t_SI = "\e[6 q"
+let &t_EI = "\e[2 q"

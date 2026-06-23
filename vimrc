@@ -1,5 +1,5 @@
 " Maintainer:	Lucas2011 <shengjiongyuan@outlook.com>
-" Last change:	2026 Fri 2
+" Last change:	2026 Jun 23
 
 " When started as "evim", evim.vim will already have done these settings, bail
 " out.
@@ -145,6 +145,7 @@ Plug 'ZSaberLv0/ZFVimIM_openapi' " 可选, 百度云输入法
 Plug 'tpope/vim-surround' " 在v的两边添加符号
 Plug 'morhetz/gruvbox' " 配色方案
 Plug 'kkew3/jieba.vim', { 'tag': 'v1.0.5', 'do': './build.sh' } " 中文分词跳转
+Plug 'tpope/vim-commentary' " Toggle comment
 call plug#end()
 
 " new colorscheme
@@ -152,6 +153,7 @@ set termguicolors
 set background=dark
 let g:gruvbox_italic=1
 autocmd vimenter * ++nested colorscheme gruvbox
+autocmd vimenter * hi Normal guibg=NONE ctermbg=NONE
 autocmd vimenter * hi CocMenuSel guibg=#c37b40
 
 if has("vms")
